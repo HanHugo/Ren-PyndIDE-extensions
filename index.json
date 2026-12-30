@@ -1,5 +1,17 @@
 {
   "name": "Ren-PyndIDE 精选扩展",
   "version": 1,
-  "extensions": []
+  "extensions": [
+    {
+      "id": "com.md3.kit",
+      "name": "MD3 (Material Design 3) 自实现组件库",
+      "version": "1.0.0",
+      "author": "MD3Kit",
+      "description": "纯 Python 自实现的 Material Design 3：CAM16/HCT 动态配色、SVG 矢量图标光栅器、圆角/阴影/状态层/涟漪自绘控件，以及按钮、卡片、开关、滑块、进度条、导航栏、对话框等 screen 组件。不依赖官方 Material 库，不修改引擎文件；随扩展卸载恢复原状。",
+      "category": "ui",
+      "downloadUrl": "https://raw.githubusercontent.com/HanHugo/Ren-PyndIDE-extensions/main/packages/com.md3.kit-1.0.0.zip",
+      "sha256": "393f4590c4dc2ee9b824e2a55240931f4342b348b21067a2db4c0ae9f5263d4a",
+      "sizeBytes": 3634933
+    }
+  ]
 }
