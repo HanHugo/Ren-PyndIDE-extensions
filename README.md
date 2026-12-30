@@ -32,3 +32,13 @@
 
 索引直链：
 `https://raw.githubusercontent.com/HanHugo/Ren-PyndIDE-extensions/main/index.json`
+
+## 当前收录
+
+| id | 名称 | 版本 | 分类 | 包路径 |
+|---|---|---|---|---|
+| `com.md3.kit` | MD3 (Material Design 3) 自实现组件库 | 1.0.0 | `ui` | `packages/com.md3.kit-1.0.0.zip` |
+
+- 下载直链：`https://raw.githubusercontent.com/HanHugo/Ren-PyndIDE-extensions/main/packages/com.md3.kit-1.0.0.zip`
+- SHA-256：`393f4590c4dc2ee9b824e2a55240931f4342b348b21067a2db4c0ae9f5263d4a`（3,634,933 字节）
+- 包内结构：`renpy-ext.json`（`entryRoot = "game"`）+ `game/md3/*.py` + `game/md3_*.rpy` + `game/md3/assets/fonts/*.ttf`（字体遵循各自 OFL / Apache 许可）
